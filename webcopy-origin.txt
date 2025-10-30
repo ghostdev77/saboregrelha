@@ -1,0 +1,316 @@
+Uri: https://cdn.utmify.com.br/scripts/utms/latest.js
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\scripts\utms\latest.js
+Content Type: text/javascript
+
+Uri: https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\css2
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4aE-_F.ttf
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\s\manrope\v20\xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4aE-_F.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4jE-_F.ttf
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\s\manrope\v20\xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk4jE-_F.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk59E-_F.ttf
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\s\manrope\v20\xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk59E-_F.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk59FO_F.ttf
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\s\manrope\v20\xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk59FO_F.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk6jFO_F.ttf
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\s\manrope\v20\xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk6jFO_F.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk79FO_F.ttf
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\s\manrope\v20\xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk79FO_F.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk7PFO_F.ttf
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\s\manrope\v20\xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk7PFO_F.ttf
+Content Type: font/ttf
+
+Uri: https://ifood.saboreegrelha.info/
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\index.htm
+Content Type: text/html
+
+Uri: https://ifood.saboreegrelha.info/details/10
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\details\10.html
+Content Type: text/html
+
+Uri: https://ifood.saboreegrelha.info/details/11
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\details\11.html
+Content Type: text/html
+
+Uri: https://ifood.saboreegrelha.info/details/12
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\details\12.html
+Content Type: text/html
+
+Uri: https://ifood.saboreegrelha.info/details/13
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\details\13.html
+Content Type: text/html
+
+Uri: https://ifood.saboreegrelha.info/details/14
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\details\14.html
+Content Type: text/html
+
+Uri: https://ifood.saboreegrelha.info/details/15
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\details\15.html
+Content Type: text/html
+
+Uri: https://ifood.saboreegrelha.info/details/16
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\details\16.html
+Content Type: text/html
+
+Uri: https://ifood.saboreegrelha.info/details/17
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\details\17.html
+Content Type: text/html
+
+Uri: https://ifood.saboreegrelha.info/details/6
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\details\6.html
+Content Type: text/html
+
+Uri: https://ifood.saboreegrelha.info/details/7
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\details\7.html
+Content Type: text/html
+
+Uri: https://ifood.saboreegrelha.info/details/8
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\details\8.html
+Content Type: text/html
+
+Uri: https://ifood.saboreegrelha.info/details/9
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\details\9.html
+Content Type: text/html
+
+Uri: https://ifood.saboreegrelha.info/order/status
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\order\status.html
+Content Type: text/html
+
+Uri: https://ifood.saboreegrelha.info/public/css/all.min.css?v=1.0.1
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\css\all.min.css
+Content Type: text/css
+
+Uri: https://ifood.saboreegrelha.info/public/css/bootstrap.min.css
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\css\bootstrap.min.css
+Content Type: text/css
+
+Uri: https://ifood.saboreegrelha.info/public/css/flatpickr.min.css
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\css\flatpickr.min.css
+Content Type: text/css
+
+Uri: https://ifood.saboreegrelha.info/public/css/global.css?v=1.0.0
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\css\global.css
+Content Type: text/css
+
+Uri: https://ifood.saboreegrelha.info/public/images/1920x28.png
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\1920x28.png
+Content Type: image/png
+
+Uri: https://ifood.saboreegrelha.info/public/images/banner_hamburguer.jpg
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\banner_hamburguer.jpg
+Content Type: image/jpeg
+
+Uri: https://ifood.saboreegrelha.info/public/images/check.png
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\check.png
+Content Type: image/png
+
+Uri: https://ifood.saboreegrelha.info/public/images/combo-lanche-1.png
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\combo-lanche-1.png
+Content Type: image/png
+
+Uri: https://ifood.saboreegrelha.info/public/images/combo-lanche-10.png
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\combo-lanche-10.png
+Content Type: image/png
+
+Uri: https://ifood.saboreegrelha.info/public/images/combo-lanche-11.png
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\combo-lanche-11.png
+Content Type: image/png
+
+Uri: https://ifood.saboreegrelha.info/public/images/combo-lanche-12.png
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\combo-lanche-12.png
+Content Type: image/png
+
+Uri: https://ifood.saboreegrelha.info/public/images/combo-lanche-2.png
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\combo-lanche-2.png
+Content Type: image/png
+
+Uri: https://ifood.saboreegrelha.info/public/images/combo-lanche-3.png
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\combo-lanche-3.png
+Content Type: image/png
+
+Uri: https://ifood.saboreegrelha.info/public/images/combo-lanche-4.png
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\combo-lanche-4.png
+Content Type: image/png
+
+Uri: https://ifood.saboreegrelha.info/public/images/combo-lanche-5.png
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\combo-lanche-5.png
+Content Type: image/png
+
+Uri: https://ifood.saboreegrelha.info/public/images/combo-lanche-6.png
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\combo-lanche-6.png
+Content Type: image/png
+
+Uri: https://ifood.saboreegrelha.info/public/images/combo-lanche-7.png
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\combo-lanche-7.png
+Content Type: image/png
+
+Uri: https://ifood.saboreegrelha.info/public/images/combo-lanche-8.png
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\combo-lanche-8.png
+Content Type: image/png
+
+Uri: https://ifood.saboreegrelha.info/public/images/combo-lanche-9.png
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\combo-lanche-9.png
+Content Type: image/png
+
+Uri: https://ifood.saboreegrelha.info/public/images/favicon_hamburguer.jpg
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\favicon_hamburguer.jpg
+Content Type: image/jpeg
+
+Uri: https://ifood.saboreegrelha.info/public/images/logo_hamburguer.jpg
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\logo_hamburguer.jpg
+Content Type: image/jpeg
+
+Uri: https://ifood.saboreegrelha.info/public/images/new-waves.svg
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\new-waves.svg
+Content Type: image/svg+xml
+
+Uri: https://ifood.saboreegrelha.info/public/images/rv1.jpg
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\rv1.jpg
+Content Type: image/jpeg
+
+Uri: https://ifood.saboreegrelha.info/public/images/rv10.jpg
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\rv10.jpg
+Content Type: image/jpeg
+
+Uri: https://ifood.saboreegrelha.info/public/images/rv2.jpg
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\rv2.jpg
+Content Type: image/jpeg
+
+Uri: https://ifood.saboreegrelha.info/public/images/rv3.jpg
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\rv3.jpg
+Content Type: image/jpeg
+
+Uri: https://ifood.saboreegrelha.info/public/images/rv4.jpg
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\rv4.jpg
+Content Type: image/jpeg
+
+Uri: https://ifood.saboreegrelha.info/public/images/rv5.jpg
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\rv5.jpg
+Content Type: image/jpeg
+
+Uri: https://ifood.saboreegrelha.info/public/images/rv6.jpg
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\rv6.jpg
+Content Type: image/jpeg
+
+Uri: https://ifood.saboreegrelha.info/public/images/rv7.jpg
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\rv7.jpg
+Content Type: image/jpeg
+
+Uri: https://ifood.saboreegrelha.info/public/images/rv8.jpg
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\rv8.jpg
+Content Type: image/jpeg
+
+Uri: https://ifood.saboreegrelha.info/public/images/rv9.jpg
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\images\rv9.jpg
+Content Type: image/jpeg
+
+Uri: https://ifood.saboreegrelha.info/public/js/bootstrap.min.js
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\js\bootstrap.min.js
+Content Type: application/javascript
+
+Uri: https://ifood.saboreegrelha.info/public/js/flatpickr.min.js
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\js\flatpickr.min.js
+Content Type: application/javascript
+
+Uri: https://ifood.saboreegrelha.info/public/js/flatpickr.pt.js
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\js\flatpickr.pt.js
+Content Type: application/javascript
+
+Uri: https://ifood.saboreegrelha.info/public/js/functions.js?v=1.0.1
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\js\functions.js
+Content Type: application/javascript
+
+Uri: https://ifood.saboreegrelha.info/public/js/jquery.mask.min.js
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\js\jquery.mask.min.js
+Content Type: application/javascript
+
+Uri: https://ifood.saboreegrelha.info/public/js/jquery.min.js
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\js\jquery.min.js
+Content Type: application/javascript
+
+Uri: https://ifood.saboreegrelha.info/public/webfonts/fa-brands-400.ttf
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\webfonts\fa-brands-400.ttf
+Content Type: application/octet-stream
+
+Uri: https://ifood.saboreegrelha.info/public/webfonts/fa-brands-400.woff
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\webfonts\fa-brands-400.woff
+Content Type: application/font-woff
+
+Uri: https://ifood.saboreegrelha.info/public/webfonts/fa-brands-400.woff2
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\webfonts\fa-brands-400.woff2
+Content Type: application/octet-stream
+
+Uri: https://ifood.saboreegrelha.info/public/webfonts/fa-duotone-900.ttf
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\webfonts\fa-duotone-900.ttf
+Content Type: application/octet-stream
+
+Uri: https://ifood.saboreegrelha.info/public/webfonts/fa-duotone-900.woff
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\webfonts\fa-duotone-900.woff
+Content Type: application/font-woff
+
+Uri: https://ifood.saboreegrelha.info/public/webfonts/fa-duotone-900.woff2
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\webfonts\fa-duotone-900.woff2
+Content Type: application/octet-stream
+
+Uri: https://ifood.saboreegrelha.info/public/webfonts/fa-light-300.ttf
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\webfonts\fa-light-300.ttf
+Content Type: application/octet-stream
+
+Uri: https://ifood.saboreegrelha.info/public/webfonts/fa-light-300.woff
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\webfonts\fa-light-300.woff
+Content Type: application/font-woff
+
+Uri: https://ifood.saboreegrelha.info/public/webfonts/fa-light-300.woff2
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\webfonts\fa-light-300.woff2
+Content Type: application/octet-stream
+
+Uri: https://ifood.saboreegrelha.info/public/webfonts/fa-regular-400.ttf
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\webfonts\fa-regular-400.ttf
+Content Type: application/octet-stream
+
+Uri: https://ifood.saboreegrelha.info/public/webfonts/fa-regular-400.woff
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\webfonts\fa-regular-400.woff
+Content Type: application/font-woff
+
+Uri: https://ifood.saboreegrelha.info/public/webfonts/fa-regular-400.woff2
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\webfonts\fa-regular-400.woff2
+Content Type: application/octet-stream
+
+Uri: https://ifood.saboreegrelha.info/public/webfonts/fa-solid-900.ttf
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\webfonts\fa-solid-900.ttf
+Content Type: application/octet-stream
+
+Uri: https://ifood.saboreegrelha.info/public/webfonts/fa-solid-900.woff
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\webfonts\fa-solid-900.woff
+Content Type: application/font-woff
+
+Uri: https://ifood.saboreegrelha.info/public/webfonts/fa-solid-900.woff2
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\webfonts\fa-solid-900.woff2
+Content Type: application/octet-stream
+
+Uri: https://ifood.saboreegrelha.info/public/webfonts/fa-thin-100.ttf
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\webfonts\fa-thin-100.ttf
+Content Type: application/octet-stream
+
+Uri: https://ifood.saboreegrelha.info/public/webfonts/fa-thin-100.woff
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\webfonts\fa-thin-100.woff
+Content Type: application/font-woff
+
+Uri: https://ifood.saboreegrelha.info/public/webfonts/fa-thin-100.woff2
+File Name: C:\Downloaded Web Sites\ifood.saboreegrelha.info\public\webfonts\fa-thin-100.woff2
+Content Type: application/octet-stream
+
